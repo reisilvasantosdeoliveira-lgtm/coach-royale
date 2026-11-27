@@ -1,0 +1,7 @@
+{
+  "mao": ["Canhão", "Mosqueteira", "Arqueiras", "Gigante"],
+  "elixir": 4,
+  "torres_aliadas": {"esq": 40, "dir": 85},
+  "unidade_hp": "percentual",
+  "tropas_inimigas": [{"tipo": "Corredor", "torre": "esq", "iminente": true, "custo_elixir": 4}]
+}
